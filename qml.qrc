@@ -1,0 +1,30 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/CheckPassword.qml</file>
+        <file>qml/MainChart.qml</file>
+        <file>qml/MainMenu.qml</file>
+        <file>qml/MainScreen.qml</file>
+        <file>qml/sys_info/SystemInfoMenu.qml</file>
+        <file>qml/sys_info/Version.qml</file>
+        <file>qml/setting/MeasuringRange.qml</file>
+        <file>qml/setting/ResponseTime.qml</file>
+        <file>qml/setting/SettingMenu.qml</file>
+        <file>qml/setting/SettingMenuNext1.qml</file>
+        <file>qml/diag/DiagMenu.qml</file>
+        <file>qml/calibration/CalibrationMenu.qml</file>
+        <file>qml/common/AutoScroller.qml</file>
+        <file>qml/common/BusyIndicator.qml</file>
+        <file>qml/common/GlobalConsts.js</file>
+        <file>qml/common/PopupKeyboard.qml</file>
+        <file>qml/common/TextField.qml</file>
+        <file>qml/common/TitleFrame.qml</file>
+        <file>qml/common/VerticalSpinBox.qml</file>
+        <file>img/lock_64x64.png</file>
+        <file>img/unlock_64x64.png</file>
+        <file>qml/sys_info/ScreenCapture.qml</file>
+        <file>qml/sys_info/FpgaUpdate.qml</file>
+        <file>qml/alarm/MalfAlarm.qml</file>
+        <file>qml/alarm/WarningAlarm.qml</file>
+    </qresource>
+</RCC>
